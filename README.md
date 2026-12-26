@@ -34,7 +34,7 @@ If the game isn't in Steam's usual place, add `--app "/path/to/Electoral Carnage
 | `audio` | Flowery's voice lines and when he says them |
 | `docs` | [How it all works](docs/STYLE_GUIDE.md) and the [fighter plans](docs/FIGHTER_PLANS.md) |
 | `tools` | Small programs used to study and test the game |
-| `trailer` | The trailer, its music and the scripts that build it |
+| `trailer` | The trailer and the scripts that build it |
 
 The guide mentions a `study` folder. It holds pictures and data from the game itself, so it isn't included.
 
@@ -42,3 +42,4 @@ The guide mentions a `study` folder. It holds pictures and data from the game it
 - Electoral Carnage belongs to its developers. This is an unofficial fan mod and needs your own copy of the game.
 - Flowery, Spamton, the other flowers, Flowery's voice clips and the lettering in their ultimates come from Deltarune by Toby Fox, by way of the [Deltarune Wiki](https://deltarune.wiki).
 - Characters, story and portraits come from the Legend of Chris wiki.
+- The trailer's music is "GTA VI" by Yuno Miles.

@@ -12,17 +12,18 @@ A mod for [Electoral Carnage](https://store.steampowered.com/app/3706810/) that 
 Trailer: [1080p](trailer/The%20Legend%20of%20Carnage.mp4) or [720p](trailer/The%20Legend%20of%20Carnage%20%28small%29.mp4). It has fast cuts and bright flashes.
 
 ## Install
-You need a Mac, the Steam version of Electoral Carnage and Python 3. Close the game, then run this in the downloaded folder:
+**Windows, Steam Deck and other SteamOS devices:** follow the [step-by-step guide](INSTALL.md).
+
+**Mac:** you need the Steam version of Electoral Carnage and Python 3. Close the game, then run this in the downloaded folder:
 
 ```
 python3 mod/install.py
 ```
 
-If the game isn't in Steam's usual place, add `--app "/path/to/Electoral Carnage.app"`.
-
 - Run it again if a Steam update removes the mod.
 - To remove the mod, run `python3 mod/install.py --uninstall`.
 - To change stats or skins, edit `mod/tweaks.txt` or `mod/skins.txt` and run the install again.
+- If the game isn't found, add `--app "/path/to/Electoral Carnage.app"`.
 
 **Play offline.** The mod is meant to switch itself off online, but that has never been tried in a real online match.
 

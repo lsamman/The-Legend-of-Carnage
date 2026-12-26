@@ -1,0 +1,21 @@
+# Flowery's voice lines.  event | chance % | priority | clips (picked at random, never the same one twice in a row)
+# priority 0 = quip: waits for the cooldown and never talks over anything. 1 = talks over quips. 2 = always heard.
+# You can edit this file: change a chance, move clips around, or delete a line to turn it off.
+cooldown | 2.0
+intro    | 100 | 2 | its_me_flowery, hey_guys, hey_there_little_guy, sorry_to_keep_you_waiting_1, its_all_in_a_name
+select   | 100 | 2 | its_me_flowery, its_all_in_a_name, leaf_it_to_me
+walk     | 12  | 0 | hey, huh
+run      | 45  | 0 | here_i_come, sanfran, here_i_come_san_frandisco
+jump     | 15  | 0 | hoo, hah
+kickflip | 50  | 0 | hoo, great_style, spiral_dance
+attack   | 45  | 0 | hah, huh, hey, take_that
+heavy    | 80  | 1 | take_that, ja-st_kidding, huh_ill_show_you, prism_blow
+super1   | 100 | 2 | jarona_1, jarona_2, jarona_3, jarona_4
+finisher | 100 | 2 | last_jarona
+super2   | 100 | 2 | omega_flowery, lend_me_your_power, powering_up
+hurt     | 25  | 0 | no_no_no, forget_it, huh
+launched | 65  | 1 | im_falling, no_no_no
+lowhp    | 100 | 1 | here_i_come_san_frandisco_weak
+idle     | 100 | 0 | stingus, suckle_it_up, its_so_human, leaf_it_to_me, sorry_about_that_little_guy
+win      | 100 | 2 | goodbye, great_style, heh_its_my_jarona, flowers_blooms_in_your_heart, my_favorite_two, one_more_for_the_fans
+dead     | 100 | 2 | im_falling

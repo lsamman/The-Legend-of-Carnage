@@ -1,0 +1,5 @@
+name=Steve Jobs
+base=Obama
+super=Ibeam
+column=-1
+row=1

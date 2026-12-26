@@ -1,0 +1,14 @@
+name=The Shadow Realm
+music=Wasteland
+order=5
+# layer = picture | depth behind the fighters
+layer=layer0.png|60
+layer=layer1.png|17
+layer=layer2.png|0
+# fx = pictures | how many | depth | x | y | pictures per second | drift | bob
+fx=phone|4|0|508|50|6|0|2
+fx=sign|6|17|262|192|7|0|0
+fx=disco|4|17|440|222|5|0|1.5
+fx=uni0|1|40|210|268|1|0.5|3
+fx=uni1|1|40|520|160|1|-0.7|3
+fx=uni2|1|40|610|250|1|0.35|3

@@ -1,0 +1,5 @@
+name=Spamton
+base=Obama
+super=BIG SHOT
+column=4
+row=1

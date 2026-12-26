@@ -1,0 +1,4 @@
+cd /private/tmp/claude-501/s/940870951540/scratchpad
+(sh film.sh V1 "projects:Kanye/SteveJobs:9;casino:RFK/HankHill:9" & sh film.sh V2 "freddy:TungTungTungSahur/FSMartinGenius:9;cyber:Spamton/Flowery:9" & sh film.sh V3 "shadow:DraculaFlow/LilJokez:9;senate:BoeJiden/Claude:9" & sh film.sh V4 "towers:Plankton/Claude:9;court:Chris/Kanye:9;menu:1130033333113000:5" & wait)
+(sh film.sh U1 "court:Chris/BoeJiden:13:ult;towers:SteveJobs/Kanye:8:ult" & sh film.sh U2 "projects:Kanye/RFK:9:ult;senate:RFK/DraculaFlow:8:ult;casino:Claude/SteveJobs:8:ult" & sh film.sh U3 "freddy:HankHill/LilJokez:9:ult;senate:BoeJiden/RFK:9:ult;shadow:LilJokez/Chris:9:ult" & sh film.sh U4 "cyber:Spamton/HankHill:11:ult;shadow:Flowery/Claude:13:ult" & wait)
+for t in V1 V2 V3 V4 U1 U2 U3 U4; do grep -E "EVENT|RESULT filmed|FAILED|^ran|still" $t.txt | cut -c1-200; done

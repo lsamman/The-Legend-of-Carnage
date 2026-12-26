@@ -1,0 +1,5 @@
+name=Plankton
+base=Obama
+super=Average Sized Metal Chair
+column=0
+row=3

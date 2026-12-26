@@ -1,0 +1,5 @@
+name=Boe Jiden
+base=Biden
+super=JIDEN JLAST!!!!
+column=0
+row=4

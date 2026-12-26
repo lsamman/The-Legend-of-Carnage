@@ -1,0 +1,10 @@
+name=Cyber City
+music=Panama City
+order=4
+# layer = picture | depth behind the fighters
+layer=layer0.png|60
+layer=layer1.png|17
+layer=layer2.png|0
+# fx = pictures | how many | depth | x | y | pictures per second | drift | bob
+fx=apple|6|17|398|138|4|0|0
+fx=arrows|4|17|212|96|5|0|0

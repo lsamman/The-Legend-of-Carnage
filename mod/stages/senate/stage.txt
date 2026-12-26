@@ -1,0 +1,10 @@
+name=Galactic Senate
+music=Oval Office
+order=6
+# layer = picture | depth behind the fighters
+layer=layer0.png|60
+layer=layer1.png|17
+layer=layer2.png|0
+# fx = pictures | how many | depth | x | y | pictures per second | drift | bob
+fx=podA|1|8|150|186|1|0.9|3
+fx=podB|1|30|560|200|1|-0.7|4

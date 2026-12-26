@@ -1,0 +1,5 @@
+name=Claude
+base=Obama
+super=The Great Data Center
+column=0
+row=1

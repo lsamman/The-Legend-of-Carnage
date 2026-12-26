@@ -1,0 +1,9 @@
+name=The 6 7 Casino
+music=UnitedBurger
+order=2
+# layer = picture | depth behind the fighters
+layer=layer0.png|17
+layer=layer1.png|0
+# fx = pictures | how many | depth | x | y | pictures per second | drift | bob
+fx=bulbs|3|0|235|261|6|0|0
+fx=relic|4|0|353|110|5|0|1.5

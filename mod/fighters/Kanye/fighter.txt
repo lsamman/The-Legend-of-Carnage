@@ -1,0 +1,5 @@
+name=Kanye West
+base=Biden
+super=Ultralight Beam
+column=-1
+row=0

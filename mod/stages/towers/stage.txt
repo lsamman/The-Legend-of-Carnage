@@ -1,0 +1,12 @@
+name=The Twelve Towers
+music=Panama City
+order=7
+# layer = picture | depth behind the fighters
+layer=layer0.png|60
+layer=layer1.png|17
+layer=layer2.png|0
+# fx = pictures | how many | depth | x | y | pictures per second | drift | bob
+fx=beamA|1|60|60|120|1|5|0
+fx=beamB|1|60|430|120|1|-6|0
+fx=heli|2|40|430|262|14|-3|4
+fx=lamp|2|0|530|178|2|0|0

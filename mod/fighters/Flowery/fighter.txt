@@ -1,0 +1,5 @@
+name=Flowery
+base=Obama
+super=Last Jarona
+column=0
+row=2

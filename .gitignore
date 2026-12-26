@@ -1,0 +1,9 @@
+# taken straight from the paid game: keep these on your own computer
+/study/
+/backup/
+# a font file the art scripts no longer need (they read ref/font/glyphs.json)
+/art/ref/font/*.woff2
+__pycache__/
+obj/
+bin/
+.DS_Store

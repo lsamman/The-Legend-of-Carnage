@@ -1,0 +1,5 @@
+name=Hank Hill
+base=Biden
+super=P-P-ProPain!
+column=5
+row=1

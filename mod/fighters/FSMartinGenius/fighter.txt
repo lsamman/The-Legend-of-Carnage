@@ -1,0 +1,5 @@
+name=FS Martin Genius
+base=Obama
+super=Two-Finger Teleport
+column=5
+row=2

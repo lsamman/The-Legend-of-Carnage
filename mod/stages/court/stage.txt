@@ -1,0 +1,8 @@
+name=The Court
+music=Rushmore
+order=8
+# layer = picture | depth behind the fighters
+layer=layer0.png|60
+layer=layer1.png|0
+# fx = pictures | how many | depth | x | y | pictures per second | drift | bob
+fx=bulbs|4|0|274|342|5|0|0

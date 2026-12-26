@@ -1,0 +1,30 @@
+// Fighter stats. Change the numbers, save, then run:  python3 install.py
+//   health  how many normal hits a fighter can take (1-99, normal 12; the bar shows the last 12)
+//   damage  how much each of their normal hits takes (1-12, normal 1)
+//   speed   running, dashing and air speed in percent (50-200)
+//   jump    jump height in percent (50-200)
+// Only used offline. Everything below is the normal game until you change it.
+Kanye | health 12 | damage 1 | speed 100 | jump 100
+SteveJobs | health 12 | damage 1 | speed 100 | jump 100
+Chris | health 12 | damage 1 | speed 100 | jump 100
+RFK | health 12 | damage 1 | speed 100 | jump 100
+HankHill | health 12 | damage 1 | speed 100 | jump 100
+FSMartinGenius | health 12 | damage 1 | speed 100 | jump 100
+Claude | health 12 | damage 1 | speed 100 | jump 100
+Flowery | health 12 | damage 1 | speed 100 | jump 100
+Plankton | health 12 | damage 1 | speed 100 | jump 100
+BoeJiden | health 12 | damage 1 | speed 100 | jump 100
+Spamton | health 12 | damage 1 | speed 100 | jump 100
+TungTungTungSahur | health 12 | damage 1 | speed 100 | jump 100
+LilJokez | health 12 | damage 1 | speed 100 | jump 100
+DraculaFlow | health 12 | damage 1 | speed 100 | jump 100
+Obama | health 12 | damage 1 | speed 100 | jump 100
+Biden | health 12 | damage 1 | speed 100 | jump 100
+Teddy | health 12 | damage 1 | speed 100 | jump 100
+RoboTeddy | health 12 | damage 1 | speed 100 | jump 100
+Lincoln | health 12 | damage 1 | speed 100 | jump 100
+Washington | health 12 | damage 1 | speed 100 | jump 100
+Jackson | health 12 | damage 1 | speed 100 | jump 100
+JFK | health 12 | damage 1 | speed 100 | jump 100
+Reagan | health 12 | damage 1 | speed 100 | jump 100
+Taft | health 12 | damage 1 | speed 100 | jump 100

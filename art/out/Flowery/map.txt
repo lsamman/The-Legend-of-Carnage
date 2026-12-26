@@ -1,0 +1,27 @@
+Idle|idle_0.png,idle_1.png,idle_2.png,idle_3.png,idle_4.png
+Run|run_0.png,run_1.png,run_2.png,run_3.png,run_4.png,run_5.png,run_6.png,run_7.png
+Dash|walk_0.png,walk_2.png,walk_4.png,walk_6.png
+Reverse Dash|walk_6.png,walk_4.png,walk_2.png,walk_0.png
+TurnAround|turn_0.png
+JumpSquat|squat_0.png,squat_1.png
+Grounding|squat_1.png,squat_0.png
+Jump|jump_0.png,jump_1.png,jump_2.png,jump_2.png,jump_3.png,jump_4.png,jump_5.png
+DoubleJump|doublejump_0.png,doublejump_1.png,doublejump_2.png,doublejump_2.png,doublejump_3.png,doublejump_4.png,doublejump_5.png
+AirIdleUp|air_0.png
+IdleSlowUp|air_1.png
+AirIdleSlowDown|air_2.png
+AirIdleDown|air_3.png
+Punch|punch_0.png,punch_1.png,punch_2.png,punch_3.png,punch_4.png
+Hit|hit_0.png
+Tumble (1)|reel_0.png
+SuperTumble|reel_0.png
+Grabbed (1)|reel_0.png
+GetShot|reel_0.png
+Fall|fall_0.png
+Dead|dead_0.png,dead_1.png
+JFK L|kdown_0.png,kdown_1.png,kdown_2.png
+NonLethalAnim (no automatic enemy win pose)|kdown_0.png,kdown_1.png,kdown_2.png
+SuperGrounded|getup_0.png
+JFK L Grounded|getup_0.png,getup_0.png,getup_0.png,getup_0.png,getup_0.png,getup_1.png,getup_1.png,getup_2.png,getup_2.png
+NonLethalGrounded|getup_0.png,getup_0.png,getup_0.png,getup_0.png,getup_0.png,getup_1.png,getup_1.png,getup_2.png,getup_2.png
+Win|win_0.png,win_1.png,win_2.png,win_3.png,win_4.png,win_5.png,win_6.png

@@ -1,0 +1,5 @@
+name=Lil Jokez
+base=Obama
+super=2007 JPEG
+column=4
+row=3

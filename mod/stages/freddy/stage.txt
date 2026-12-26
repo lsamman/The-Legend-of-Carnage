@@ -1,0 +1,9 @@
+name=Freddy Fazbear's
+music=Training
+order=3
+# layer = picture | depth behind the fighters
+layer=layer0.png|17
+layer=layer1.png|0
+# fx = pictures | how many | depth | x | y | pictures per second | drift | bob
+fx=eyes|8|0|286|166|2|0|0
+fx=foxy|6|0|634|82|1.4|0|0

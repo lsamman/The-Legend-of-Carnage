@@ -1,0 +1,5 @@
+name=RFK
+base=Obama
+super=A Disturbance in the Fabric
+column=5
+row=0

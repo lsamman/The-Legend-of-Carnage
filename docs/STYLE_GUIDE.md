@@ -116,7 +116,7 @@ Every layer is 950 x 525 pixels. The middle 750 is what you draw; `Layer.widen` 
 - All tests ran muted, so nobody has judged the sound by ear. That includes the trailer, whose sound was only measured.
 
 ## Trailer
-`trailer/The Legend of Carnage.mp4`: 66 seconds, 1920 x 1080, 60 pictures a second. The fights and ultimates are filmed from the real mod in a copy of the game. The music is made by `trailer/music.py` at 150 beats a minute, so one beat is 24 pictures and every cut lands on a beat.
-- `trailer/cut.py <footage folder> <work folder>` writes the cut list, the lettering and the sound mix.
+`trailer/The Legend of Carnage.mp4`: 60 seconds, 1920 x 1080, 60 pictures a second. The fights and ultimates are filmed from the real mod in a copy of the game. The music is "GTA VI" by Yuno Miles, 163 beats a minute, and every cut lands on a beat. The song itself isn't in the project, so rebuilding needs your own copy.
+- `trailer/cut.py <footage folder> <work folder> <song.wav>` writes the cut list, the lettering and the sound mix.
 - `trailer/render.swift` (build with `swiftc -O`) turns those into the video.
 - `trailer/film/` holds the filming code. Its paths point at a temporary copy of the game, so they need changing before it can film again.
